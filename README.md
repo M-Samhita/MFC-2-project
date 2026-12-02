@@ -1,1 +1,1 @@
-# MFC-2-project
+# MRI-CT Scan Image Fusion 
